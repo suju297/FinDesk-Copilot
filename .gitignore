@@ -1,0 +1,14 @@
+.venv
+.venv*/
+.env
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+
+# Local API/LLM credentials (copy from *.sample files)
+api/OAI_CONFIG_LIST
+api/config_api_keys
+
+# Local logs
+api/*.log
